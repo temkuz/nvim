@@ -14,3 +14,5 @@ require('keymap')
 require('gruvbox')
 vim.cmd('colorscheme gruvbox')
 
+-- short message
+require('short_message')
